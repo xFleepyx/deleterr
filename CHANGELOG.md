@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.6](https://github.com/rfsbraz/deleterr/compare/v0.3.5...v0.3.6) (2026-12-17)
+
+
+### Bug Fixes
+
+* **exclusions:** re-check Plex tags after mid-pass auto-reload ([#454](https://github.com/rfsbraz/deleterr/issues/454)) ([7c3ee39](https://github.com/rfsbraz/deleterr/commit/7c3ee395f0bd8bcb905397c7f4f297ee8ac20c6c))
+
 ## [0.3.5](https://github.com/rfsbraz/deleterr/compare/v0.3.4...v0.3.5) (2026-12-15)
 
 
